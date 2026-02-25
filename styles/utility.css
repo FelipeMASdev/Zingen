@@ -1,0 +1,55 @@
+.container{
+    --max-width: 375px;
+    width: min(var(--max-width), 100% - var(--px-lg) * 2);
+    border: salmon 1px solid;
+    margin-inline: auto;
+}
+
+.py-base{
+  padding-block: var(--py-base);
+}
+
+.py-lg{
+  padding-block: var(--py-lg);
+}
+
+.py-xl{
+  padding-block: var(--py-xl);
+}
+
+.px-lg{
+  padding-inline: var(--px-lg);
+}
+
+.desktop-only{
+  display: none;
+}
+
+.mobile-only{
+  display: initial;
+}
+
+.even-columns{
+  display: grid;
+  gap: 1rem;
+}
+
+/* Desktop layout */
+@media (width >= 80em){
+    .container{
+        --max-width: 80rem;
+    }
+
+    .desktop-only{
+        display: initial;
+    }
+
+    .mobile-only{
+        display: none;
+    }
+
+    .even-columns{
+      grid-auto-flow: column;
+      grid-auto-columns: 1fr;
+    }
+}

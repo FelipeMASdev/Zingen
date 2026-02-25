@@ -34,6 +34,13 @@
   --fs-lg: 1.25rem; /* h3 */
   --fs-xl: 1.5rem;  /* h2 */
   --fs-2xl: 2.5rem; /* h1 */
+
+  /* spacing */
+  --px-lg: 1.5rem;
+
+  --py-base: 1rem;
+  --py-lg: 1.5rem;
+  --py-xl: 3rem;
 }
 
 html{
@@ -76,11 +83,20 @@ ul[role="list"]{
   list-style: none;
 }
 
+/* Desktop layout */
 @media (width >= 80em){
 
   :root{
+    /* Font */
     --fs-lg: 2rem; /* h3 */
     --fs-xl: 3rem;  /* h2 */
-    --fs-2xl: 4rem; /* h1 */    
+    --fs-2xl: 4rem; /* h1 */
+    
+    /* spacing */
+    --px-lg: 2rem;
+
+    --py-base: 1.5rem;
+    --py-lg: 2.5rem;
+    --py-xl: 5rem; 
   }
 }
