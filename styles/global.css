@@ -77,6 +77,19 @@ h3{
 a{
   text-decoration: none;
   color: inherit;
+
+  &:hover{
+    
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+
+    background: linear-gradient(
+      90deg,
+      var(--brand-color-secondary) 0%,
+      var(--brand-color-primary) 100%
+    );
+  }
 }
 
 ul[role="list"]{
