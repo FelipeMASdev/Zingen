@@ -48,6 +48,8 @@
   position: relative;
 
   &::before{
+    /*creates a black background inside the button, before its content with a 1.5px distance from the btn's border on all sides, making the button itself appear as a fake border and this as the inside of the button */
+
     content: "";
     position: absolute;
     border-radius: inherit;
@@ -56,6 +58,8 @@
   }
 
   &::after{
+    /* creates a element inside .btn after it's content, and defines the background color, set's the content as the value of aria-label property, and clips the background to the area of the text, color transparent, so the text itself is transparent and bg appears*/
+
     content: attr(aria-label);
     background: var(--btn-bg-color);
     -webkit-background-clip: text;
