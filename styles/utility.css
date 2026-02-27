@@ -28,7 +28,7 @@
 }
 
 .mobile-only{
-  display: initial;
+  display: visible;
 }
 
 .even-columns{
@@ -50,6 +50,10 @@
 
 .gap-1\.5{
   gap: 1.5rem;
+}
+
+.gap-2{
+  gap: 2rem;
 }
 
 .grid{
